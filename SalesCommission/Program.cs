@@ -78,6 +78,12 @@ if (isValid)
     Console.WriteLine($"Employee Name: {employeeName}");
     Console.WriteLine($"Basic Salary: {basicSalary}");
     Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Gross Sales: {grossSales}");
+    Console.WriteLine($"Returned Value: {returnedValue}");
+    Console.WriteLine($"Net Sales: {netSales}");
+    Console.WriteLine($"Monthly Target: {monthlyTarget}");
+    Console.WriteLine($"Achievement: {achievementPercentage:F2}%");
+    Console.WriteLine("--------------------------------------------------");
 }
 else
 {
