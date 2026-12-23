@@ -72,8 +72,12 @@ if (isValid)
     decimal finalCommission = originalCommission - deduction;
 
     // ========== REPORT ==========
-    Console.WriteLine($"Name: {employeeName}");
-    Console.WriteLine($"Net Sales: {netSales}");
+    Console.WriteLine("==================================================");
+    Console.WriteLine("         MONTHLY SALES COMPENSATION REPORT        ");
+    Console.WriteLine("==================================================");
+    Console.WriteLine($"Employee Name: {employeeName}");
+    Console.WriteLine($"Basic Salary: {basicSalary}");
+    Console.WriteLine("--------------------------------------------------");
 }
 else
 {
