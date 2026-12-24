@@ -71,25 +71,35 @@ if (isValid)
     }
     decimal finalCommission = originalCommission - deduction;
 
+    decimal bonus = 0m;
+    if (achievementPercentage >= 150 && returnRate <= 5)
+    {
+        bonus = 2000m;
+    }
+
+    decimal finalCompensation = basicSalary + finalCommission + bonus;
+
     // ========== REPORT ==========
     Console.WriteLine("==================================================");
     Console.WriteLine("         MONTHLY SALES COMPENSATION REPORT        ");
     Console.WriteLine("==================================================");
-    Console.WriteLine($"Employee Name: {employeeName}");
-    Console.WriteLine($"Basic Salary: {basicSalary}");
+    Console.WriteLine($"Employee Name           : {employeeName}");
+    Console.WriteLine($"Basic Salary            : {basicSalary}");
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Gross Sales: {grossSales}");
-    Console.WriteLine($"Returned Value: {returnedValue}");
-    Console.WriteLine($"Net Sales: {netSales}");
-    Console.WriteLine($"Monthly Target: {monthlyTarget}");
-    Console.WriteLine($"Achievement: {achievementPercentage:F2}%");
+    Console.WriteLine($"Gross Sales             : {grossSales}");
+    Console.WriteLine($"Returned Products       : {returnedValue}");
+    Console.WriteLine($"Net Sales               : {netSales}");
+    Console.WriteLine($"Monthly Target          : {monthlyTarget}");
+    Console.WriteLine($"Target Achievement      : {achievementPercentage:F2}%");
+    Console.WriteLine($"Return Rate             : {returnRate:F2}%");
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Return Rate: {returnRate:F2}%");
-    Console.WriteLine($"Commission Rate: {commissionRate:P0}");
-    Console.WriteLine($"Original Commission: {originalCommission:F2}");
-    Console.WriteLine($"Deduction: {deduction:F2}");
-    Console.WriteLine($"Final Commission: {finalCommission:F2}");
+    Console.WriteLine($"Commission Rate         : {commissionRate:P0}");
+    Console.WriteLine($"Original Commission     : {originalCommission:F2}");
+    Console.WriteLine($"Commission Deduction    : {deduction:F2}");
+    Console.WriteLine($"Final Commission        : {finalCommission:F2}");
+    Console.WriteLine($"Performance Bonus       : {bonus:F2}");
     Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Final Compensation      : {finalCompensation:F2}");
 }
 else
 {
