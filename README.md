@@ -1,6 +1,6 @@
 # Retail Sales Commission System
 
-is is C# console application that calculates sales commissions, return penalties, and performance bonuses, and generates a monthly sales compensation report.
+It is C# console application that calculates sales commissions, return penalties, and performance bonuses, and generates a monthly sales compensation report.
 
 ## How to Run
 
